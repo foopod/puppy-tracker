@@ -1,1 +1,154 @@
-[{"name":"Red","color":"#ff0000","sex":"female","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":430},{"date":"2026-08-01T03:36:50.494Z","weight":500},{"date":"2026-08-01T03:37:50.759Z","weight":562}]},{"name":"Orange","color":"#ff8a00","sex":"male","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":400},{"date":"2026-08-01T03:36:50.494Z","weight":497},{"date":"2026-08-01T03:37:50.759Z","weight":555}]},{"name":"Runt","color":"#ff1cf6","sex":"female","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":360},{"date":"2026-08-01T03:36:50.494Z","weight":373},{"date":"2026-08-01T03:37:50.759Z","weight":450}]},{"name":"Jamaica","color":"#0ae913","sex":"female","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":440},{"date":"2026-08-01T03:36:50.494Z","weight":489},{"date":"2026-08-01T03:37:50.759Z","weight":530}]},{"name":"Light Blue","color":"#32daff","sex":"female","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":410},{"date":"2026-08-01T03:36:50.494Z","weight":453},{"date":"2026-08-01T03:37:50.759Z","weight":516}]},{"name":"Burgandy","color":"#850002","sex":"male","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":460},{"date":"2026-08-01T03:36:50.494Z","weight":485},{"date":"2026-08-01T03:37:50.759Z","weight":556}]},{"name":"France","color":"#efefef","sex":"male","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":460},{"date":"2026-08-01T03:36:50.494Z","weight":495},{"date":"2026-08-01T03:37:50.759Z","weight":600}]},{"name":"Dark Blue","color":"#1b17e8","sex":"female","weights":[{"date":"2026-08-01T03:35:29.862Z","weight":380},{"date":"2026-08-01T03:36:50.494Z","weight":395},{"date":"2026-08-01T03:37:50.759Z","weight":498}]}]
+[
+  {
+    "name": "Red",
+    "color": "#ff0000",
+    "sex": "female",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 430
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 500
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 562
+      }
+    ]
+  },
+  {
+    "name": "Orange",
+    "color": "#ff8a00",
+    "sex": "male",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 400
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 497
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 555
+      }
+    ]
+  },
+  {
+    "name": "Runt",
+    "color": "#ff1cf6",
+    "sex": "female",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 360
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 373
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 450
+      }
+    ]
+  },
+  {
+    "name": "Jamaica",
+    "color": "#0ae913",
+    "sex": "female",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 440
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 489
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 530
+      }
+    ]
+  },
+  {
+    "name": "Light Blue",
+    "color": "#32daff",
+    "sex": "female",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 410
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 453
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 516
+      }
+    ]
+  },
+  {
+    "name": "Burgandy",
+    "color": "#850002",
+    "sex": "male",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 460
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 485
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 556
+      }
+    ]
+  },
+  {
+    "name": "France",
+    "color": "#efefef",
+    "sex": "male",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 460
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 495
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 600
+      }
+    ]
+  },
+  {
+    "name": "Dark Blue",
+    "color": "#1b17e8",
+    "sex": "female",
+    "weights": [
+      {
+        "date": "2026-07-30",
+        "weight": 380
+      },
+      {
+        "date": "2026-07-31",
+        "weight": 395
+      },
+      {
+        "date": "2026-08-01",
+        "weight": 498
+      }
+    ]
+  }
+]
