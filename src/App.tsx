@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Box, Button, Stack, Typography } from '@mui/material'
 import PuppyDialog from './PuppyDialog'
-import ExportDialog from './ExportDialog'
+import OpenInBrowserNotice from './OpenInBrowserNotice'
+import { isInAppBrowser } from './inAppBrowser'
 import WeighDialog from './WeighDialog'
 import { LineChart } from '@mui/x-charts'
 
@@ -52,8 +53,19 @@ function App() {
   const [puppies, setPuppies] = useState<Puppy[]>(loadPuppiesFromLocalStorage)
   const [addPuppyDialogOpen, setAddPuppyDialogOpen] = useState(false)
   const [weighSessionOpen, setWeighSessionOpen] = useState(false)
-  const [exportDialogOpen, setExportDialogOpen] = useState(false)
   const importInputRef = useRef<HTMLInputElement>(null)
+  const [dismissedInAppWarning, setDismissedInAppWarning] = useState(false)
+
+  const exportPuppies = () => {
+    const url = URL.createObjectURL(
+      new Blob([JSON.stringify(puppies, null, 2)], { type: 'application/json' }),
+    )
+    const link = document.createElement('a')
+    link.href = url
+    link.download = `puppies-${new Date().toISOString().slice(0, 10)}.json`
+    link.click()
+    URL.revokeObjectURL(url)
+  }
 
   const importPuppies = async (file: File) => {
     try {
@@ -72,6 +84,10 @@ function App() {
       localStorage.setItem('puppies', JSON.stringify(puppies));
     }
   }, [puppies]);
+
+  if (isInAppBrowser() && !dismissedInAppWarning) {
+    return <OpenInBrowserNotice onDismiss={() => setDismissedInAppWarning(true)} />
+  }
 
   // One x value per weigh-in day, shared by every series ('YYYY-MM-DD' sorts chronologically).
   const dates = [...new Set(puppies.flatMap((puppy) => puppy.weights.map((weight) => weight.date)))].sort()
@@ -133,7 +149,7 @@ function App() {
         <Button variant="outlined" onClick={() => setWeighSessionOpen(true)}>
           Weigh a Puppy
         </Button>
-        <Button variant="outlined" onClick={() => setExportDialogOpen(true)}>
+        <Button variant="outlined" onClick={exportPuppies}>
           Export Data
         </Button>
         <Button variant="outlined" onClick={() => importInputRef.current?.click()}>
@@ -163,9 +179,6 @@ function App() {
           }}
           onClose={() => setAddPuppyDialogOpen(false)}
         />
-      }
-      {exportDialogOpen &&
-        <ExportDialog puppies={puppies} onClose={() => setExportDialogOpen(false)} />
       }
       {weighSessionOpen &&
         <WeighDialog
